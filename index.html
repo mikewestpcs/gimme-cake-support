@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Gimme Cake — Support</title>
+<style>
+  :root {
+    --bg: #FAF3EC;
+    --card: #FFFFFF;
+    --ink: #3B2A22;
+    --muted: #7A6A60;
+    --accent: #E85D9E;
+    --rule: rgba(59, 42, 34, 0.12);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #181114;
+      --card: #241A1E;
+      --ink: #F3E8E0;
+      --muted: #B5A49B;
+      --accent: #F27BB2;
+      --rule: rgba(243, 232, 224, 0.14);
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 3.5rem 1.25rem 4rem;
+  }
+  .mark { font-size: 3rem; line-height: 1; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0.5rem 0 0.25rem; }
+  .tagline { color: var(--muted); margin: 0 0 2rem; }
+  h2 { font-size: 1.2rem; margin: 2.2rem 0 0.6rem; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--rule);
+    border-radius: 16px;
+    padding: 1.1rem 1.3rem;
+    margin: 1rem 0;
+  }
+  .card h2 { margin: 0 0 0.4rem; font-size: 1.05rem; }
+  .card p { margin: 0; }
+  a { color: var(--accent); }
+  .button {
+    display: inline-block;
+    background: var(--accent);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.7rem 1.4rem;
+    border-radius: 999px;
+    margin-top: 0.6rem;
+  }
+  footer {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin-top: 3rem;
+    border-top: 1px solid var(--rule);
+    padding-top: 1.5rem;
+  }
+</style>
+</head>
+<body>
+<main>
+  <div class="mark">🎂</div>
+  <h1>Gimme Cake</h1>
+  <p class="tagline">Birthday freebies, all in one place — track them, get reminded, cash them in.</p>
+
+  <div class="card">
+    <h2>Need help or have feedback?</h2>
+    <p>
+      Email us and a human will get back to you.
+    </p>
+    <a class="button" href="mailto:merivwest@gmail.com?subject=Gimme%20Cake%20support">Email support</a>
+  </div>
+
+  <div class="card">
+    <h2>Spotted a wrong or expired offer?</h2>
+    <p>
+      Brands change their birthday perks all the time. Each entry in the app
+      shows an honest verification label, but if you catch one that's out of
+      date, <a href="mailto:merivwest@gmail.com?subject=Gimme%20Cake%20offer%20correction">tell
+      us which brand</a> and we'll re-check it against the brand's own terms.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>A note on the offers</h2>
+    <p>
+      Gimme Cake is a catalog. Every freebie is a third-party loyalty-program
+      perk run by the brand itself — we don't issue the rewards, and brands
+      may change or end their programs at any time.
+    </p>
+  </div>
+
+  <footer>
+    <a href="privacy.html">Privacy policy</a> ·
+    <a href="mailto:merivwest@gmail.com">merivwest@gmail.com</a>
+  </footer>
+</main>
+</body>
+</html>
